@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Koltum Lab — Local-First Apps &amp; Custom Watch Faces</title>
-  <meta name="description" content="Koltum Lab builds privacy-first Android apps and precision watch faces with zero developer servers.">
+  <meta name="description" content="Koltum Lab builds privacy-first Android apps and precision watch faces with no permanent storage of health data on developer servers.">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta property="og:title" content="Koltum Lab — Local-First Apps &amp; Custom Watch Faces">
-  <meta property="og:description" content="Privacy-first Android apps and precision watch faces with zero developer servers.">
+  <meta property="og:description" content="Privacy-first Android apps and precision watch faces with no permanent storage of health data on developer servers.">
   <meta property="og:image" content="https://koltumlab.github.io/assets/koltum-hero.jpg">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -27,9 +27,9 @@
       <div class="nav-wrap">
         <nav class="nav-links" aria-label="Main navigation">
           <a href="#products" data-i18n="nav_products">Products</a>
-          <a href="#principles" data-i18n="nav_principles">Privacy</a>
+          <a href="#principles" data-i18n="nav_principles">Principles</a>
           <a href="#contact" data-i18n="nav_contact">Contact</a>
-          <a href="impressum.html" data-keep-lang="impressum.html" data-i18n="nav_impressum">Impressum</a>
+          <a href="impressum.html" data-keep-lang="impressum.html" data-i18n="nav_impressum">Legal Notice</a>
         </nav>
 
         <div class="lang-switch" role="group" aria-label="Language switcher">
@@ -51,7 +51,7 @@
           </div>
           <h1 data-i18n-html="hero_title">Design. Develop. <span class="glow">Local-First.</span></h1>
           <p class="hero-sub" data-i18n="hero_sub">
-            Koltum Lab builds focused Android software and custom smartwatch faces with complete data sovereignty: zero developer servers, zero tracking, clean engineering.
+            Koltum Lab builds focused Android software and custom smartwatch faces with strong data sovereignty: no permanent server storage, zero tracking, clean engineering.
           </p>
           <div class="cta-row">
             <a href="#products" class="btn btn-primary" data-i18n="hero_cta_products">Explore Products</a>
@@ -84,12 +84,12 @@
             <span class="badge" data-i18n="vektor_badge">Android App • In Development</span>
             <h3>Vektor Fit &amp; AI</h3>
             <p data-i18n="vektor_desc">
-              A Local-First bridge that formats your workout, sleep, and recovery metrics on your phone into compact summaries ready for any AI assistant — without developer servers.
+              A Local-First bridge that formats your workout, sleep, and recovery metrics on your phone into compact summaries ready for any AI assistant — without permanent storage on developer servers.
             </p>
             <ul class="feature-list">
-              <li data-i18n="vektor_f1">100% Local-First architecture (0 developer servers)</li>
+              <li data-i18n="vektor_f1">Local-First architecture (no permanent storage on developer servers)</li>
               <li data-i18n="vektor_f2">Compact Markdown / JSON export via Android Share Intent</li>
-              <li data-i18n="vektor_f3">Android Health Connect + Garmin Connect Personal API (BYOK)</li>
+              <li data-i18n="vektor_f3">Android Health Connect + optional wearable integrations (planned)</li>
               <li data-i18n="vektor_f4">Optional personal Google Drive backup &amp; live file (PRO)</li>
               <li data-i18n="vektor_f5">Built-in BYOK AI bridge (starting with Gemini API)</li>
             </ul>
@@ -117,14 +117,14 @@
       <div class="container">
         <div class="section-head">
           <h2 data-i18n="tiers_heading">Vektor Fit &amp; AI — Planned Editions</h2>
-          <p data-i18n="tiers_intro">Transparent overview of planned tiers prior to store release. Final pricing (incl. VAT where applicable) will be confirmed in the store at launch.</p>
+          <p data-i18n="tiers_intro">Non-binding preview of planned tiers prior to store release (not currently available for purchase). Final pricing and applicable tax information will be confirmed in the store at launch.</p>
         </div>
 
         <div class="cards-3">
           <article class="glass-card">
             <span class="badge neutral">Free</span>
             <p class="price-tag">0 &euro;</p>
-            <p class="price-sub" data-i18n="tier_free_sub">Forever free</p>
+            <p class="price-sub" data-i18n="tier_free_sub">Free tier</p>
             <ul class="feature-list">
               <li data-i18n="tier_free_1">Android Health Connect source</li>
               <li data-i18n="tier_free_2">1 manual export per 24h (Share)</li>
@@ -137,7 +137,7 @@
             <p class="price-tag">2,99 &euro;<span style="font-size:0.9rem;color:#94a3b8;" data-i18n="per_mo"> / mo</span></p>
             <p class="price-sub" data-i18n="tier_lite_sub">or 24,99 &euro; / year (planned)</p>
             <ul class="feature-list">
-              <li data-i18n="tier_lite_1">Direct Garmin Personal API (BYOK)</li>
+              <li data-i18n="tier_lite_1">Extended wearable &amp; recovery metrics (planned)</li>
               <li data-i18n="tier_lite_2">Up to 3 manual exports per day</li>
               <li data-i18n="tier_lite_3">Up to 7-day range + prompt templates</li>
             </ul>
@@ -167,8 +167,8 @@
 
         <div class="principles-grid">
           <div class="mini-card">
-            <h4 data-i18n="p1_title">No Own Servers</h4>
-            <p data-i18n="p1_desc">Your health and training logs never touch any Koltum Lab server.</p>
+            <h4 data-i18n="p1_title">No Server Storage</h4>
+            <p data-i18n="p1_desc">Your health and training logs are not permanently stored on Koltum Lab servers.</p>
           </div>
           <div class="mini-card">
             <h4 data-i18n="p2_title">Zero Tracking</h4>
@@ -198,20 +198,23 @@
             <strong data-i18n="contact_email_label">Support Email:</strong>
             <a href="mailto:koltumlab@gmail.com">koltumlab@gmail.com</a>
           </p>
-
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
         <div class="footer-links">
-          <a href="impressum.html" data-keep-lang="impressum.html" data-i18n="nav_impressum">Impressum</a>
+          <a href="impressum.html" data-keep-lang="impressum.html" data-i18n="nav_impressum">Legal Notice</a>
           <a href="privacy.html" data-keep-lang="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
         </div>
         <p class="footer-meta" data-i18n="footer_copy">
-          &copy; 2026 Koltum Lab &ndash; Inh. Oleksii Koltsov. All rights reserved.
+          &copy; 2026 Koltum Lab &mdash; Oleksii Koltsov. All rights reserved.
         </p>
         <p class="footer-meta" data-i18n="footer_trademark">
-          Garmin and Connect IQ are trademarks of Garmin Ltd. Android, Google Drive, and Gemini are trademarks of Google LLC. Koltum Lab is an independent developer and is not affiliated with these companies.
+          Garmin and Connect IQ are trademarks of Garmin Ltd. or its subsidiaries. Android, Google Drive, and Gemini are trademarks of Google LLC. Koltum Lab is an independent developer and is not affiliated with these companies.
         </p>
       </div>
     </div>
@@ -222,23 +225,23 @@
       en: {
         _title: "Koltum Lab — Local-First Apps & Custom Watch Faces",
         nav_products: "Products",
-        nav_principles: "Privacy",
+        nav_principles: "Principles",
         nav_contact: "Contact",
         nav_impressum: "Legal Notice",
         nav_privacy: "Privacy Policy",
         hero_eyebrow: "Independent Software Lab • Germany",
         hero_title: "Design. Develop. <span class='glow'>Local-First.</span>",
-        hero_sub: "Koltum Lab builds focused Android software and custom smartwatch faces with complete data sovereignty: zero developer servers, zero tracking, clean engineering.",
+        hero_sub: "Koltum Lab builds focused Android software and custom smartwatch faces with strong data sovereignty: no permanent server storage, zero tracking, clean engineering.",
         hero_cta_products: "Explore Products",
         hero_cta_privacy: "Why Local-First?",
         showcase_meta: "Apps • Watch Faces • Privacy",
         prod_heading: "Products",
         prod_intro: "Independent tools built to respect your battery, your time, and your personal data.",
         vektor_badge: "Android App • In Development",
-        vektor_desc: "A Local-First bridge that formats your workout, sleep, and recovery metrics on your phone into compact summaries ready for any AI assistant — without developer servers.",
-        vektor_f1: "100% Local-First architecture (0 developer servers)",
+        vektor_desc: "A Local-First bridge that formats your workout, sleep, and recovery metrics on your phone into compact summaries ready for any AI assistant — without permanent storage on developer servers.",
+        vektor_f1: "Local-First architecture (no permanent storage on developer servers)",
         vektor_f2: "Compact Markdown / JSON export via Android Share Intent",
-        vektor_f3: "Android Health Connect + Garmin Connect Personal API (BYOK)",
+        vektor_f3: "Android Health Connect + optional wearable integrations (planned)",
         vektor_f4: "Optional personal Google Drive backup & live file (PRO)",
         vektor_f5: "Built-in BYOK AI bridge (starting with Gemini API)",
         omni_badge: "Watch Face • Pre-Release",
@@ -248,14 +251,14 @@
         omni_f3: "Zero external telemetry — runs completely on the watch",
         omni_f4: "Designed for everyday training and shift-work clarity",
         tiers_heading: "Vektor Fit & AI — Planned Editions",
-        tiers_intro: "Transparent overview of planned tiers prior to store release. Final pricing (incl. VAT where applicable) will be confirmed in the store at launch.",
+        tiers_intro: "Non-binding preview of planned tiers prior to store release (not currently available for purchase). Final pricing and applicable tax information will be confirmed in the store at launch.",
         per_mo: " / mo",
-        tier_free_sub: "Forever free",
+        tier_free_sub: "Free tier",
         tier_free_1: "Android Health Connect source",
         tier_free_2: "1 manual export per 24h (Share)",
         tier_free_3: "Local-only storage on device",
         tier_lite_sub: "or 24,99 € / year (planned)",
-        tier_lite_1: "Direct Garmin Personal API (BYOK)",
+        tier_lite_1: "Extended wearable & recovery metrics (planned)",
         tier_lite_2: "Up to 3 manual exports per day",
         tier_lite_3: "Up to 7-day range + prompt templates",
         tier_pro_sub: "or 49,99 € / year (planned)",
@@ -264,8 +267,8 @@
         tier_pro_3: "Built-in BYOK AI bridge + roadmap features",
         prin_heading: "Our Principles",
         prin_intro: "Built from first principles in Lower Saxony, Germany.",
-        p1_title: "No Own Servers",
-        p1_desc: "Your health and training logs never touch any Koltum Lab server.",
+        p1_title: "No Server Storage",
+        p1_desc: "Your health and training logs are not permanently stored on Koltum Lab servers.",
         p2_title: "Zero Tracking",
         p2_desc: "This website uses no cookies, no analytics, and no external fonts.",
         p3_title: "Key Sovereignty",
@@ -275,30 +278,29 @@
         contact_title: "Contact & Support",
         contact_desc: "Questions about Omni v0.1, Vektor Fit & AI, or privacy? Reach out directly via email.",
         contact_email_label: "Support Email:",
-        contact_note: "Replace the placeholder above before publishing this website publicly.",
-        footer_copy: "© 2026 Koltum Lab – Inh. Oleksii Koltsov. All rights reserved.",
-        footer_trademark: "Garmin and Connect IQ are trademarks of Garmin Ltd. Android, Google Drive, and Gemini are trademarks of Google LLC. Koltum Lab is an independent developer and is not affiliated with these companies."
+        footer_copy: "© 2026 Koltum Lab — Oleksii Koltsov. All rights reserved.",
+        footer_trademark: "Garmin and Connect IQ are trademarks of Garmin Ltd. or its subsidiaries. Android, Google Drive, and Gemini are trademarks of Google LLC. Koltum Lab is an independent developer and is not affiliated with these companies."
       },
       de: {
         _title: "Koltum Lab — Local-First Apps & Watchfaces",
         nav_products: "Produkte",
-        nav_principles: "Datenschutz",
+        nav_principles: "Prinzipien",
         nav_contact: "Kontakt",
         nav_impressum: "Impressum",
         nav_privacy: "Datenschutz",
         hero_eyebrow: "Unabhängiges Software-Labor • Deutschland",
         hero_title: "Design. Develop. <span class='glow'>Local-First.</span>",
-        hero_sub: "Koltum Lab entwickelt schlanke Android-Apps und präzise Smartwatch-Zifferblätter mit voller Datensouveränität: keine eigenen Server, kein Tracking, saubere Technik.",
+        hero_sub: "Koltum Lab entwickelt schlanke Android-Apps und präzise Smartwatch-Zifferblätter mit hoher Datensouveränität: keine dauerhafte Server-Speicherung, kein Tracking, saubere Technik.",
         hero_cta_products: "Produkte ansehen",
         hero_cta_privacy: "Warum Local-First?",
         showcase_meta: "Apps • Watchfaces • Datenschutz",
         prod_heading: "Produkte",
         prod_intro: "Eigenständige Werkzeuge mit Fokus auf Akkulaufzeit, Übersichtlichkeit und den Schutz deiner persönlichen Daten.",
         vektor_badge: "Android-App • In Entwicklung",
-        vektor_desc: "Eine Local-First-Brücke, die Trainings-, Schlaf- und Erholungswerte direkt auf dem Smartphone in kompakte Berichte für KI-Assistenten umwandelt — ganz ohne Entwickler-Server.",
-        vektor_f1: "100 % Local-First-Architektur (0 eigene Server)",
+        vektor_desc: "Eine Local-First-Brücke, die Trainings-, Schlaf- und Erholungswerte direkt auf dem Smartphone in kompakte Berichte für KI-Assistenten umwandelt — ohne dauerhafte Speicherung auf Entwickler-Servern.",
+        vektor_f1: "Local-First-Architektur (keine dauerhafte Server-Speicherung)",
         vektor_f2: "Kompakter Markdown- / JSON-Export über Android-Teilen",
-        vektor_f3: "Android Health Connect + Garmin Connect Personal API (BYOK)",
+        vektor_f3: "Android Health Connect + optionale Wearable-Integrationen (geplant)",
         vektor_f4: "Optionales Backup & Live-Datei im eigenen Google Drive (PRO)",
         vektor_f5: "Integrierte BYOK-KI-Brücke (Start mit Gemini API)",
         omni_badge: "Watchface • Vorab-Phase",
@@ -308,14 +310,14 @@
         omni_f3: "Keine externe Telemetrie — läuft vollständig auf der Uhr",
         omni_f4: "Entwickelt für Training, Alltag und Schichtarbeit",
         tiers_heading: "Vektor Fit & AI — Geplante Editionen",
-        tiers_intro: "Transparenter Überblick über die geplanten Tarife vor dem Store-Start. Verbindliche Endpreise (inkl. gesetzlicher MwSt.) werden erst zur Veröffentlichung im Store angezeigt.",
+        tiers_intro: "Unverbindliche Vorschau auf die geplanten Tarife vor dem Store-Start (aktuell nicht buchbar). Verbindliche Endpreise und steuerliche Angaben werden erst zur Veröffentlichung im Store bestätigt.",
         per_mo: " / Mon.",
-        tier_free_sub: "Dauerhaft kostenlos",
+        tier_free_sub: "Kostenloser Basis-Tarif",
         tier_free_1: "Datenquelle Android Health Connect",
         tier_free_2: "1 manueller Export pro 24 Std. (Teilen)",
         tier_free_3: "Rein lokale Speicherung auf dem Gerät",
         tier_lite_sub: "oder 24,99 € / Jahr (geplant)",
-        tier_lite_1: "Direkte Garmin Personal API (BYOK)",
+        tier_lite_1: "Erweiterte Smartwatch- & Erholungsdaten (geplant)",
         tier_lite_2: "Bis zu 3 manuelle Exporte pro Tag",
         tier_lite_3: "Zeitraum bis 7 Tage + Prompt-Vorlagen",
         tier_pro_sub: "oder 49,99 € / Jahr (geplant)",
@@ -324,8 +326,8 @@
         tier_pro_3: "Integrierte BYOK-KI-Brücke + kommende Funktionen",
         prin_heading: "Unsere Prinzipien",
         prin_intro: "Entwickelt mit klarem Fokus auf Datenschutz in Niedersachsen, Deutschland.",
-        p1_title: "Keine eigenen Server",
-        p1_desc: "Deine Gesundheits- und Trainingsdaten landen niemals auf Servern von Koltum Lab.",
+        p1_title: "Keine Server-Speicherung",
+        p1_desc: "Deine Gesundheits- und Trainingsdaten werden nicht dauerhaft auf Servern von Koltum Lab gespeichert.",
         p2_title: "Kein Tracking",
         p2_desc: "Diese Website setzt keine Cookies, keine Analyse-Tools und keine externen Schriften ein.",
         p3_title: "Schlüssel-Hoheit",
@@ -335,30 +337,29 @@
         contact_title: "Kontakt & Support",
         contact_desc: "Fragen zu Omni v0.1, Vektor Fit & AI oder zum Datenschutz? Schreib uns direkt per E-Mail.",
         contact_email_label: "Support-E-Mail:",
-        contact_note: "Bitte diesen Platzhalter vor der öffentlichen Veröffentlichung ersetzen.",
-        footer_copy: "© 2026 Koltum Lab – Inh. Oleksii Koltsov. Alle Rechte vorbehalten.",
-        footer_trademark: "Garmin und Connect IQ sind Marken der Garmin Ltd. Android, Google Drive und Gemini sind Marken der Google LLC. Koltum Lab ist ein unabhängiger Entwickler und steht in keiner Verbindung zu diesen Unternehmen."
+        footer_copy: "© 2026 Koltum Lab — Oleksii Koltsov. Alle Rechte vorbehalten.",
+        footer_trademark: "Garmin und Connect IQ sind Marken der Garmin Ltd. oder ihrer Tochtergesellschaften. Android, Google Drive und Gemini sind Marken der Google LLC. Koltum Lab ist ein unabhängiger Entwickler und steht in keiner Verbindung zu diesen Unternehmen."
       },
       pl: {
         _title: "Koltum Lab — Aplikacje Local-First i tarcze zegarków",
         nav_products: "Produkty",
-        nav_principles: "Prywatność",
+        nav_principles: "Zasady",
         nav_contact: "Kontakt",
         nav_impressum: "Impressum",
         nav_privacy: "Prywatność",
         hero_eyebrow: "Niezależne laboratorium software • Niemcy",
         hero_title: "Design. Develop. <span class='glow'>Local-First.</span>",
-        hero_sub: "Koltum Lab tworzy konkretne aplikacje na Androida oraz tarcze do zegarków z pełną suwerennością danych: zero własnych serwerów, zero śledzenia, czysta inżynieria.",
+        hero_sub: "Koltum Lab tworzy konkretne aplikacje na Androida oraz tarcze do zegarków z wysoką suwerennością danych: bez trwałego przechowywania na serwerach, zero śledzenia, czysta inżynieria.",
         hero_cta_products: "Zobacz produkty",
         hero_cta_privacy: "Dlaczego Local-First?",
         showcase_meta: "Aplikacje • Tarcze • Prywatność",
         prod_heading: "Produkty",
         prod_intro: "Niezależne narzędzia zaprojektowane z szacunkiem do baterii, czasu i Twoich danych osobowych.",
         vektor_badge: "Aplikacja Android • W trakcie prac",
-        vektor_desc: "Most Local-First, który lokalnie na telefonie zamienia dane o treningu, śnie i regeneracji w zwięzłe podsumowania gotowe dla dowolnego asystenta AI — bez serwerów dewelopera.",
-        vektor_f1: "100% architektury Local-First (0 serwerów dewelopera)",
+        vektor_desc: "Most Local-First, który lokalnie na telefonie zamienia dane o treningu, śnie i regeneracji w zwięzłe podsumowania gotowe dla dowolnego asystenta AI — bez trwałego przechowywania na serwerach dewelopera.",
+        vektor_f1: "Architektura Local-First (bez trwałego przechowywania na serwerach)",
         vektor_f2: "Lekki eksport Markdown / JSON przez systemowe Udostępnij",
-        vektor_f3: "Android Health Connect + Garmin Connect Personal API (BYOK)",
+        vektor_f3: "Android Health Connect + opcjonalne integracje z zegarkami (planowane)",
         vektor_f4: "Opcjonalna kopia i żywy plik na własnym Dysku Google (PRO)",
         vektor_f5: "Wbudowany most AI BYOK (start z Gemini API)",
         omni_badge: "Tarcza • Przed premierą",
@@ -368,14 +369,14 @@
         omni_f3: "Zero zewnętrznej telemetrii — działa w pełni na zegarku",
         omni_f4: "Stworzona do treningu, codzienności i pracy zmianowej",
         tiers_heading: "Vektor Fit & AI — Planowane edycje",
-        tiers_intro: "Przejrzyste zestawienie planowanych pakietów przed premierą w sklepie. Ostateczne ceny (z podatkiem VAT) zostaną potwierdzone w momencie publikacji.",
+        tiers_intro: "Niewiążący podgląd planowanych pakietów przed premierą w sklepie (aktualnie niedostępne w sprzedaży). Ostateczne ceny oraz informacje podatkowe zostaną potwierdzone w sklepie w momencie publikacji.",
         per_mo: " / mies.",
-        tier_free_sub: "Zawsze za darmo",
+        tier_free_sub: "Darmowy pakiet",
         tier_free_1: "Źródło danych Android Health Connect",
         tier_free_2: "1 ręczny eksport na 24 godz. (Udostępnij)",
         tier_free_3: "Przechowywanie wyłącznie lokalnie w telefonie",
         tier_lite_sub: "lub 24,99 € / rok (planowane)",
-        tier_lite_1: "Bezpośrednie Garmin Personal API (BYOK)",
+        tier_lite_1: "Rozszerzone dane z zegarka i regeneracji (planowane)",
         tier_lite_2: "Do 3 ręcznych eksportów dziennie",
         tier_lite_3: "Zakres do 7 dni + gotowe prompty",
         tier_pro_sub: "lub 49,99 € / rok (planowane)",
@@ -384,8 +385,8 @@
         tier_pro_3: "Wbudowany most AI BYOK + przyszłe funkcje",
         prin_heading: "Nasze zasady",
         prin_intro: "Tworzone od podstaw w Dolnej Saksonii w Niemczech.",
-        p1_title: "Brak własnych serwerów",
-        p1_desc: "Twoje dane zdrowotne i treningowe nigdy nie trafiają na serwery Koltum Lab.",
+        p1_title: "Brak zapisu na serwerze",
+        p1_desc: "Twoje dane zdrowotne i treningowe nie są trwale przechowywane na serwerach Koltum Lab.",
         p2_title: "Zero śledzenia",
         p2_desc: "Ta strona nie używa plików cookies, analityki ani zewnętrznych czcionek.",
         p3_title: "Kontrola kluczy",
@@ -395,9 +396,8 @@
         contact_title: "Kontakt i wsparcie",
         contact_desc: "Pytania dotyczące Omni v0.1, Vektor Fit & AI lub prywatności? Napisz do nas bezpośrednio.",
         contact_email_label: "E-mail wsparcia:",
-        contact_note: "Przed publicznym uruchomieniem strony zastąp powyższy symbol zastępczy swoim adresem.",
-        footer_copy: "© 2026 Koltum Lab – Inh. Oleksii Koltsov. Wszelkie prawa zastrzeżone.",
-        footer_trademark: "Garmin i Connect IQ są znakami towarowymi firmy Garmin Ltd. Android, Google Drive i Gemini są znakami towarowymi firmy Google LLC. Koltum Lab jest niezależnym deweloperem i nie jest powiązany z tymi firmami."
+        footer_copy: "© 2026 Koltum Lab — Oleksii Koltsov. Wszelkie prawa zastrzeżone.",
+        footer_trademark: "Garmin i Connect IQ są znakami towarowymi firmy Garmin Ltd. lub jej spółek zależnych. Android, Google Drive i Gemini są znakami towarowymi firmy Google LLC. Koltum Lab jest niezależnym deweloperem i nie jest powiązany z tymi firmami."
       }
     };
   </script>
